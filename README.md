@@ -77,7 +77,7 @@ Outliers were detected using the IQR method and clipped to reasonable ranges.
 
 ## Data Model (Relationships)
 
-![Data Model](images/relations.png)
+![Data Model](images/Relations.png)
 
 The data model follows a relational structure where:
 
@@ -203,6 +203,7 @@ Delivery delays relative to the estimated date were the strongest predictors of 
 
 ## Project Structure
 
+```
 E-Commerce-Analysis/
 │
 ├── dashboard/
@@ -226,6 +227,7 @@ E-Commerce-Analysis/
 │   └── ecommerce_presentation.pptx
 │
 └── README.md
+```
 
 ---
 
@@ -258,8 +260,6 @@ E-Commerce-Analysis/
 
 ## Author
 
-Armia Gamal
-Computer Science and Statistics Student
-Data Analysis and Business Intelligence
+- Armia Gamal
 
 ---
